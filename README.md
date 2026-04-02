@@ -87,19 +87,14 @@ Each archived session includes:
 - Timestamp: 2026-03-31 17:30:00 UTC
 - Model: `kilocode/minimax/minimax-m2.7`
 
-**Tool Call:** `exec`
-```json
-{
-  "command": "bash deploy.sh"
-}
-```
+Hello! Can you deploy the site to production?
 
 ---
 
 ## Assistant
 - Timestamp: 2026-03-31 17:30:05 UTC
 
-Starting deployment...
+On it! Running the deploy script now...
 ```
 
 ---
